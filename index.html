@@ -3,23 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Consultation et téléchargement du relevé de notes L3.">
-  <title>Relevés de notes L3</title>
+  <meta name="description" content="Portail officiel de vérification et d'authentification des documents de l'Université Nayeba International de Dabou (UNID).">
+  <title>Portail de vérification des documents | UNID</title>
   <style>
     * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; font-family: Arial, sans-serif; background: #f1f5f9; color: #172554; }
-    main { width: 100%; max-width: 560px; padding: 40px 28px; text-align: center; background: #fff; border-radius: 18px; box-shadow: 0 12px 35px rgba(15, 23, 42, .10); }
-    h1 { margin: 0 0 12px; font-size: clamp(24px, 5vw, 32px); }
-    p { margin: 0 0 28px; color: #475569; line-height: 1.6; }
-    a { display: inline-block; padding: 14px 22px; border-radius: 10px; background: #1d4ed8; color: #fff; font-weight: 700; text-decoration: none; }
-    a:hover { background: #1e40af; }
+    body { margin: 0; min-height: 100vh; font-family: Arial, Helvetica, sans-serif; background: #f3f6fb; color: #172554; }
+    header { background: #fff; border-bottom: 4px solid #d99a19; box-shadow: 0 3px 16px rgba(15, 35, 75, .10); padding: 22px 18px; }
+    .brand { max-width: 1050px; margin: auto; display: flex; align-items: center; justify-content: center; gap: 22px; }
+    .logo { width: 112px; height: 112px; flex: 0 0 112px; }
+    .heading { text-align: left; }
+    .heading .eyebrow { margin: 0 0 8px; color: #b77908; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+    h1 { margin: 0; color: #123b78; font-size: clamp(21px, 3.5vw, 34px); line-height: 1.2; text-transform: uppercase; }
+    .subtitle { margin: 8px 0 0; color: #475569; font-size: clamp(14px, 2vw, 18px); font-weight: 600; }
+    main { width: calc(100% - 32px); max-width: 680px; margin: 54px auto; padding: 38px 28px; text-align: center; background: #fff; border-radius: 18px; box-shadow: 0 12px 35px rgba(15, 23, 42, .09); }
+    .seal { width: 54px; height: 54px; margin: 0 auto 16px; display: grid; place-items: center; border-radius: 50%; background: #eaf2ff; color: #1d4ed8; font-size: 26px; }
+    main h2 { margin: 0 0 12px; color: #123b78; font-size: 24px; }
+    main p { margin: 0 auto 26px; max-width: 490px; color: #526174; line-height: 1.7; }
+    .download { display: inline-block; padding: 15px 24px; border-radius: 10px; background: #16458a; color: #fff; font-weight: 700; text-decoration: none; transition: background .2s, transform .2s; }
+    .download:hover { background: #0e3268; transform: translateY(-1px); }
+    footer { padding: 0 16px 28px; text-align: center; color: #64748b; font-size: 13px; }
+    @media (max-width: 600px) { header { padding: 18px 14px; } .brand { gap: 13px; } .logo { width: 82px; height: 82px; flex-basis: 82px; } .heading .eyebrow { font-size: 10px; letter-spacing: 1px; } .subtitle { line-height: 1.4; } main { margin: 32px auto; padding: 30px 20px; } }
   </style>
 </head>
 <body>
+  <header>
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 200 200" role="img" aria-label="Logo de l'Université Nayeba International de Dabou">
+        <defs><style>.blue{fill:none;stroke:#1760a4;stroke-width:5;stroke-linecap:round}.gold{fill:#e8a21a}.navy{fill:#183d7a}</style></defs>
+        <path class="blue" d="M39 119C14 84 28 34 78 13M161 119c25-35 11-85-39-106"/>
+        <path class="blue" d="M31 104l-12-7 14-3M27 82l-12-5 13-5M31 60l-10-9 14-2M43 40l-6-12 14 4M59 24l-1-13 12 8M169 104l12-7-14-3M173 82l12-5-13-5M169 60l10-9-14-2M157 40l6-12-14 4M141 24l1-13-12 8"/>
+        <path class="gold" d="M56 54l44-15 44 15-44 16z"/><path class="gold" d="M71 64v19c17 10 41 10 58 0V64l-29 10z"/>
+        <path class="navy" d="M25 137c27-19 54-18 75-2 21-16 48-17 75 2l-3 8c-27-16-49-14-72 3-23-17-45-19-72-3z"/>
+        <path class="navy" d="M22 153c29-17 54-16 78 0 24-16 49-17 78 0l-3 8c-28-14-51-13-75 5-24-18-47-19-75-5z"/>
+        <path class="navy" d="M96 160h8v22h-8z"/><path class="blue" d="M25 174c25-11 50-9 75 9 25-18 50-20 75-9"/>
+        <text x="100" y="111" text-anchor="middle" font-family="Arial" font-size="27" font-weight="bold" fill="#d98e0a">UNID</text>
+        <text x="100" y="126" text-anchor="middle" font-family="Arial" font-size="7.5" font-weight="bold" fill="#d98e0a">UNIVERSITÉ NAYEBA</text>
+        <text x="100" y="135" text-anchor="middle" font-family="Arial" font-size="7" font-weight="bold" fill="#d98e0a">INTERNATIONAL DE DABOU</text>
+      </svg>
+      <div class="heading">
+        <p class="eyebrow">Université Nayeba International de Dabou</p>
+        <h1>Portail de vérification et d'authentification des documents</h1>
+        <p class="subtitle">UNID — Plateforme de consultation des documents officiels</p>
+      </div>
+    </div>
+  </header>
   <main>
-    <h1>RELEVÉS DE NOTES L3</h1>
-    <p>Consultez et téléchargez le document PDF en cliquant sur le bouton ci-dessous.</p>
-    <a href="/releves_de_notes_L3.pdf" download="releves_de_notes_L3.pdf">Télécharger le relevé de notes (PDF)</a>
+    <div class="seal" aria-hidden="true">✓</div>
+    <h2>Document officiel</h2>
+    <p>Le relevé de notes de Licence 3 est disponible. Cliquez sur le bouton ci-dessous pour consulter ou télécharger le fichier PDF.</p>
+    <a class="download" href="/releves_de_notes_L3.pdf" download="releves_de_notes_L3.pdf">Télécharger le relevé de notes (PDF)</a>
   </main>
+  <footer>Université Nayeba International de Dabou (UNID) · Portail documentaire</footer>
 </body>
 </html>
